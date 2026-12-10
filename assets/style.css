@@ -88,6 +88,14 @@ h3 { font-size: 1.15rem; margin: 1.4em 0 .4em; }
 .libro .k { font-family: var(--sans); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
 .libro .t { font-size: 1.12rem; color: var(--accent); }
 .libro a.am { font-family: var(--sans); font-size: .9rem; font-weight: 600; }
+/* fascia del libro in cima alle pagine gratuite */
+.subito { display: flex; gap: 14px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 12px; padding: 12px 16px; margin: 0 0 24px; }
+.subito .cop { flex: none; line-height: 0; }
+.subito img { width: 64px; height: auto; border-radius: 2px 3px 3px 2px; box-shadow: 0 3px 8px rgba(0, 0, 0, .2); }
+.subito .tx { flex: 1; min-width: 0; }
+.subito p { margin: 0; font-size: .95rem; line-height: 1.4; }
+.subito .t { font-size: 1.05rem; color: var(--accent); margin-bottom: 2px; }
+.subito .btn { flex: none; white-space: nowrap; }
 
 /* note e riquadri */
 .box { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 18px 0; }
@@ -195,6 +203,10 @@ details.box summary { cursor: pointer; font-weight: bold; }
   .palla { width: 140px; height: 140px; font-size: 3.8rem; }
   .libro { align-items: flex-start; padding: 14px; gap: 14px; }
   .libro img { width: 72px; }
+  .subito { flex-wrap: wrap; padding: 12px; }
+  .subito img { width: 52px; }
+  .subito .tx { flex-basis: calc(100% - 70px); }
+  .subito .btn { width: 100%; justify-content: center; white-space: normal; }
   .lav .cc, .fasi { grid-template-columns: 1fr; }
   .foglio { padding: 18px 14px; font-size: 13px; margin: 14px -6px; }
   .foglio .fh h2 { font-size: 21px; }
@@ -209,7 +221,7 @@ details.box summary { cursor: pointer; font-weight: bold; }
 @media print {
   @page { size: A4; margin: 10mm; }
   body { background: #fff; font-size: 11pt; }
-  .top, .hero, .foot, .noprint, .libro, .toolbar, .skip, .intro, h2.noprint { display: none !important; }
+  .top, .hero, .foot, .noprint, .libro, .subito, .toolbar, .skip, .intro, h2.noprint { display: none !important; }
   main { padding: 0; }
   .wrap { max-width: none; padding: 0; }
   a { color: inherit; text-decoration: none; }
