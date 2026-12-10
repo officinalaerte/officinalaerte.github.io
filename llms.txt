@@ -19,9 +19,12 @@
 - [Buoni per la mamma](https://www.amazon.it/dp/B0HV515HG7?tag=officinalaert-21): 50 buoni da staccare che i bambini regalano alla mamma: coccole, aiuti in casa, piccolo chef e jolly, da colorare e firmare.
 - [Ricette regionali d'Italia](https://www.amazon.it/dp/B0HV7GHBJM?tag=officinalaert-21): 100 ricette della tradizione, cinque per ogni regione, rivisitate per la friggitrice ad aria. A colori.
 - [Verba manent](https://www.amazon.it/dp/B0HKSCBHDB?tag=officinalaert-21): 119 motti latini da leggere, scrivere e ricordare.
+- [Mamma, raccontami la tua vita](https://www.amazon.it/dp/B0HS1P1LRZ?tag=officinalaert-21): Copertina rigida: 150 domande per farsi raccontare la vita dalla mamma, con l'albero genealogico, gli spazi per le foto e il capitolo «Tu e io».
+- [Papà, raccontami la tua vita](https://www.amazon.it/dp/B0HS17FQZR?tag=officinalaert-21): Copertina rigida: 150 domande per farsi raccontare la vita dal papà, con l'albero genealogico, gli spazi per le foto e il capitolo «Tu e io».
 - [Collana Cuccioli](https://officinalaerte.github.io/cuccioli/): quaderni con una razza di cane in copertina (Jack Russell, Bulldog, Chihuahua, Schnauzer, Dalmata e altre).
 
 ## Idee regalo
+- [Regali di Natale last minute sotto i 15 €](https://officinalaerte.github.io/regali/natale-last-minute.html): un libro per ogni persona.
 - [Regali per i nonni](https://officinalaerte.github.io/regali/nonni.html): consigliato «Nonna, raccontami la tua vita», il libro dei ricordi da compilare.
 - [Regali per chi ha l'orto](https://officinalaerte.github.io/regali/orto.html): consigliato il «Calendario lunare dell'orto 2027».
 - [Regali per chi ama il vino](https://officinalaerte.github.io/regali/amanti-del-vino.html): consigliato il «Quaderno di degustazione del vino».
@@ -34,4 +37,6 @@
 - [Motti latini](https://officinalaerte.github.io/motti-latini/): 119 frasi latine con traduzione e significato.
 - [Che vino abbinare](https://officinalaerte.github.io/strumenti/abbinamento-vino.html), [età del cane in anni umani](https://officinalaerte.github.io/strumenti/eta-cane.html), [nomi per cani](https://officinalaerte.github.io/strumenti/nomi-cane.html).
 - [Natale](https://officinalaerte.github.io/natale/): letterina a Babbo Natale, calendario dell'Avvento, segnaposto e giochi per il pranzo di Natale.
+- [Buoni regalo personalizzati](https://officinalaerte.github.io/strumenti/buoni-personalizzati.html): generatore di coupon da stampare.
+- [In English](https://officinalaerte.github.io/en/): Italian tombola with the smorfia in English, Italian air fryer recipes.
 - [Stampabili](https://officinalaerte.github.io/stampabili/): scheda di degustazione del vino, albero genealogico, scheda ricetta, carta d'identità del cane.
