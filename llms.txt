@@ -39,4 +39,9 @@
 - [Natale](https://officinalaerte.github.io/natale/): letterina a Babbo Natale, calendario dell'Avvento, segnaposto e giochi per il pranzo di Natale.
 - [Buoni regalo personalizzati](https://officinalaerte.github.io/strumenti/buoni-personalizzati.html): generatore di coupon da stampare.
 - [In English](https://officinalaerte.github.io/en/): Italian tombola with the smorfia in English, Italian air fryer recipes.
+- [I nostri libri, da sfogliare](https://officinalaerte.github.io/libri/): pagine interne, contenuti e domande frequenti di ogni libro di Officina Laerte.
+- [Ricette per la friggitrice ad aria](https://officinalaerte.github.io/ricette/): piatti regionali italiani con dosi, tempi e temperature.
+- [Regioni da colorare](https://officinalaerte.github.io/stampabili/regioni-da-colorare/): 20 disegni e schede per la scuola primaria.
+- [Guide](https://officinalaerte.github.io/guide/): regali per i nonni, intervista ai nonni per la scuola, tombola in parrocchia, friggitrice ad aria, ricette di famiglia, degustazione del vino.
+- [Kit delle feste](https://officinalaerte.github.io/kit-delle-feste/): PDF gratuito con cartelle della tombola, tabellone, domande ai nonni e buoni di Natale.
 - [Stampabili](https://officinalaerte.github.io/stampabili/): scheda di degustazione del vino, albero genealogico, scheda ricetta, carta d'identità del cane.
