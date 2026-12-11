@@ -26,6 +26,31 @@
 .ccg b{font-size:17px}.ccg p{margin:0;font-size:14.5px}.ccg .btn{margin-top:auto;align-self:flex-start}
 .avviso{background:#fff6dc;border:2px solid #f4b942;border-radius:14px;padding:12px 16px;margin:18px 0}
 .ccg-tutte{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#e8f7f5;border-radius:14px;padding:14px 18px;margin:10px 0 24px}
+.ccg-libro{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;background:linear-gradient(135deg,#e3f2ff,#fff6dc);border:2px solid #2b2d42;border-radius:18px;padding:18px 22px;margin:22px 0}
+.ccg-libro img{width:100%;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.25);transform:rotate(-2deg)}
+.ccg-libro .k{display:inline-block;background:#e63946;color:#fff;font-weight:700;border-radius:999px;padding:3px 12px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+.ccg-libro h2{margin:8px 0 4px}.ccg-libro .s{margin:0 0 8px;font-weight:700;color:#ff7a3d}
+.ccg-libro form{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}.ccg-libro input{flex:1;min-width:200px;padding:10px 12px;border:2px solid #2b2d42;border-radius:10px;font:inherit}
+.ccg-libro ul{margin:6px 0 0;padding-left:20px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:0 0 10px}
+.pgrid li{background:#fff;border-radius:14px;box-shadow:0 1px 8px rgba(0,0,0,.08);overflow:hidden;display:flex;flex-direction:column}
+.pgrid img{width:100%;height:auto;display:block;background:#fffaf0;border-bottom:4px solid var(--c,#ff7a3d)}
+.pgrid .tx{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}.pgrid b{font-size:16.5px}.pgrid .m{font-size:13.5px;color:#555}
+.pgrid .gr{align-self:flex-start;background:#2ec4b6;color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.pgrid a{color:inherit;text-decoration:none}.pgrid a.vai{margin-top:auto;color:var(--accent);font-weight:700;text-decoration:underline}
+.chiavi{letter-spacing:-2px;font-size:14px}.chiavi .off{opacity:.22}
+.lampo{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.lampo span{background:#fff;border:2px solid #2b2d42;border-radius:12px;padding:6px 12px;font-size:15px}
+.lampo .rosso{background:#ffe3e5;border-color:#b82a35}
+.eroe{width:100%;max-width:720px;height:auto;display:block;margin:0 auto 10px;border-radius:16px;background:#fffaf0}
+.mat{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mat ul{margin:0;padding-left:20px}
+.passi{list-style:none;padding:0;counter-reset:p}.passi li{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:center;background:#fff;border-radius:14px;box-shadow:0 1px 6px rgba(0,0,0,.07);padding:12px;margin:0 0 12px}
+.passi img{width:100%;height:auto;border-radius:10px;border:1px solid #eee}.passi h3{margin:0 0 4px}.passi h3::before{counter-increment:p;content:counter(p);display:inline-flex;width:30px;height:30px;border-radius:50%;background:#ff7a3d;color:#fff;align-items:center;justify-content:center;margin-right:8px;border:2px solid #2b2d42}
+.passi .adulto{display:inline-block;background:#ffe3e5;color:#b82a35;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700;margin-bottom:4px}
+.passi .prova{font-size:14px;color:#1f9a8e;font-weight:700}
+.sapevi{background:#fff6dc;border-left:6px solid #f4b942;border-radius:10px;padding:10px 14px}
+.prob{width:100%;border-collapse:collapse}.prob td{border-bottom:1px solid #ddd;padding:6px 8px;vertical-align:top}.prob td:first-child{font-weight:700;white-space:nowrap}
+@media(max-width:720px){.ccg-libro{grid-template-columns:1fr}.ccg-libro img{max-width:200px}.passi li{grid-template-columns:1fr}.mat{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -171,6 +196,16 @@
 <h2>Per veri inventori</h2>
 <ul class="ccg"><li><a class="th" href="../cartone-colla-genio/pdf/cartone-colla-genio-fogli.pdf"><img src="../img/cartone/fogli.jpg" alt="Anteprima: I fogli dell'inventore" width="400" height="566" loading="lazy"></a><div class="tx"><b>I fogli dell'inventore</b><p>Dal libro: il patto di sicurezza, la lista «Non buttare!» da attaccare al frigo, il quaderno, l'album dei traguardi e il brevetto.</p><a class="btn" href="../cartone-colla-genio/pdf/cartone-colla-genio-fogli.pdf" download>Scarica il PDF (9 fogli)</a></div></li><li><a class="th" href="../cartone-colla-genio/pdf/cartone-colla-genio-colora.pdf"><img src="../img/cartone/colora.jpg" alt="Anteprima: Rotolino da colorare" width="400" height="566" loading="lazy"></a><div class="tx"><b>Rotolino da colorare</b><p>La mascotte del libro da colorare e la pagina «Che cosa inventerai?».</p><a class="btn" href="../cartone-colla-genio/pdf/cartone-colla-genio-colora.pdf" download>Scarica il PDF (2 fogli)</a></div></li></ul>
 <p class="small muted">I fogli dell'inventore sono pagine del libro: si stampano adattati all'A4, quindi lì la scala non conta. Si possono fotocopiare quante volte vuoi.</p>
+<section class="ccg-libro" id="il-libro" aria-label="Il libro in arrivo">
+<img src="../img/cartone/copertina.jpg" alt="Copertina del libro Cartone, colla e genio: Il grande libro delle piccole invenzioni, con la mascotte Rotolino" width="400" height="522" loading="lazy">
+<div><span class="k">In arrivo su Amazon</span>
+<h2>Cartone, colla e genio</h2><p class="s">Il grande libro delle piccole invenzioni · Volume 1</p>
+<p>Trenta invenzioni da costruire con rotoli, scatole, tappi e cannucce: macchine che corrono, razzi, strumenti musicali, un caleidoscopio, il flipper, la lampadina delle idee e il gran finale a reazione a catena. Ogni progetto ha i passi disegnati uno per uno, la scienza spiegata semplice, «Non funziona?» e la sfida del genio. Per bambini <b>dai 6 anni</b>, con la mascotte Rotolino.</p>
+<p><b>Vuoi sapere quando esce?</b> Iscriviti alla nostra lettera: ti scriviamo il giorno dell'uscita.</p>
+<form action="https://officinalaerte.substack.com/subscribe" method="get" target="_blank"><label class="vh" for="ccg-email-sagome">La tua email</label><input id="ccg-email-sagome" type="email" name="email" placeholder="La tua email" required autocomplete="email"><button class="btn" type="submit">Avvisami</button></form>
+<p class="small muted">Ti iscrivi su Substack a «La lettera di Officina Laerte». Puoi cancellarti quando vuoi.</p></div>
+</section>
+<p>Sei progetti del libro sono anche qui, gratis e passo per passo: <a href="../lavoretti-per-bambini/">i lavoretti con materiale di riciclo</a>.</p>
 <h2>Per i grandi</h2>
 <div class="intro narrow">
 <p>Gli altri progetti del libro non hanno bisogno di sagome: si costruiscono con rotoli, scatole, tappi e cannucce seguendo i passi disegnati. Taglierino, colla a caldo e punteruolo li usa solo un adulto, come dice il bollino rosso «Lo fa un grande».</p>
