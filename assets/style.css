@@ -20,6 +20,7 @@
 .t-cane { --accent: #8a6a1f; --accent-soft: #f6efdc; }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 1.0625rem; line-height: 1.6; }
 img { max-width: 100%; height: auto; }
@@ -236,4 +237,29 @@ table.riep td .nw + .nw { color: var(--muted); }
 @media (max-width: 720px) {
   table.riep th, table.riep td { padding: 6px 5px; font-size: .78rem; }
   table.riep .nw { display: block; }
+}
+
+/* ---------------------------------------------------------- tombola: voce, TV e partita a distanza */
+.tv:fullscreen, .tv:-webkit-full-screen { background: var(--paper); padding: 2vh 3vw; overflow: auto; }
+.tv:fullscreen .estrattore { grid-template-columns: 1fr 1.25fr; align-items: center; min-height: 80vh; }
+.tv:fullscreen .palla { width: 38vh; height: 38vh; font-size: 19vh; }
+.tv:fullscreen #significato { font-size: 5vh; }
+.tv:fullscreen #significato span { font-size: 3.6vh; }
+.tv:fullscreen .tabellone { max-width: none; }
+.tv:fullscreen .blocco span { font-size: 3.2vh; aspect-ratio: auto; height: 7.6vh; }
+.gioc { list-style: none; padding: 0; margin: 14px 0; display: grid; gap: 10px; }
+.gioc li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.gioc li b { flex: 1 1 140px; }
+.vinto { color: #1f6b3a; font-weight: bold; }
+table.cartella.gioca { max-width: 560px; margin: 0 auto 18px; }
+table.cartella.gioca td { height: auto; }
+table.cartella.gioca td button { width: 100%; min-height: 48px; border: 0; background: none; font: inherit; font-family: var(--sans); color: inherit; cursor: pointer; padding: 0; }
+table.cartella.gioca td button[aria-pressed="true"] { background: var(--accent); color: #fff; box-shadow: inset 0 0 0 3px var(--gold); }
+#stato { text-align: center; font-size: 1.3rem; min-height: 1.6em; margin: 8px 0; }
+.estrattore > *, .tabellone > *, .blocco > * { min-width: 0; }
+@media (max-width: 720px) {
+  .estrattore { padding: 16px 12px; }
+  .tabellone { gap: 6px; }
+  .blocco { gap: 2px; padding: 3px; }
+  .blocco span { font-size: .85rem; }
 }
