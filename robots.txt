@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://officinalaerte.github.io/sitemap.xml
+Sitemap: https://officinalaerte.github.io/mappa-sito.xml
+Sitemap: https://officinalaerte.github.io/feed.xml
