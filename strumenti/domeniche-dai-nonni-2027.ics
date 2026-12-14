@@ -1,0 +1,365 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Officina Laerte//Domeniche dai nonni 2027//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Le domeniche dai nonni
+X-WR-CALDESC:Una domanda da fare ai nonni ogni domenica\, per trenta sett
+ imane. Officina Laerte\, officinalaerte.github.io
+BEGIN:VEVENT
+UID:domenica-nonni-1-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Perché ti hanno dato il tuo nome? Ti è sempre
+  piaciuto?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-2-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Come si sono conosciuti i tuoi genitori? Che st
+ oria si raccontava in casa?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-3-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Ti ricordi dei tuoi nonni? Che persone erano?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-4-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Da dove viene la nostra famiglia? Ci sono stori
+ e o segreti che si raccontano da generazioni?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-5-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: C'è un oggetto passato di mano in mano nella n
+ ostra famiglia? Che storia ha?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-6-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è il tuo primo ricordo in assoluto? Quant
+ i anni potevi avere?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-7-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Com'era la casa dove sei cresciuto? Chi ci abit
+ ava e dove dormivi?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-8-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Che compiti avevi in casa o in campagna da picc
+ olo?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-9-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Come andavi a scuola: a piedi\, in bicicletta\,
+  con la corriera? Con chi?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-10-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Cosa sognavi di fare «da grande»?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-11-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Chi erano i tuoi migliori amici? Cosa facevate 
+ insieme?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-12-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Andavi a ballare? Dove\, con chi\, e che musica
+  si ballava?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-13-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Quanta libertà ti davano i tuoi genitori? Cosa
+  era proibito\, e cosa facevi lo stesso?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-14-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è stato il tuo primo viaggio lontano da c
+ asa?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-15-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è stato il tuo primo lavoro? Quanti anni 
+ avevi e quanto guadagnavi?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-16-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Come hai conosciuto il nonno\, o la nonna? Dove
+  eravate?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-17-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Quando hai capito che era la persona giusta?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-18-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è\, secondo te\, il segreto per stare ins
+ ieme tanti anni?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-19-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Perché avete scelto quei nomi per i vostri fig
+ li?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-20-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Ti ricordi la prima volta che hai preso in brac
+ cio il tuo primo nipote?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-21-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Com'erano la Vigilia\, il Natale e la Befana a 
+ casa tua? Cosa si trovava nella calza?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-22-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Quali piatti delle feste non potevano mancare? 
+ Chi li preparava?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-23-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Quali lavori si facevano tutti insieme: la vend
+ emmia\, la conserva\, il pane\, il bucato?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-24-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Come si viveva senza frigorifero\, senza televi
+ sione e senza telefono in casa?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-25-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: In cosa si stava meglio una volta? E in cosa og
+ gi si sta meglio?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-26-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è stato il momento più felice della tua 
+ vita?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-27-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è la cosa più coraggiosa che hai fatto?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-28-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Qual è il consiglio che ti hanno dato e che si
+  è rivelato giusto?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-29-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: C'è una tradizione di famiglia che vorresti ch
+ e continuassimo?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+BEGIN:VEVENT
+UID:domenica-nonni-30-2027@officinalaerte.github.io
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:Domanda ai nonni: Cosa vorresti che i tuoi nipoti sapessero sempr
+ e della loro famiglia?
+DESCRIPTION:Chiamali\, o mandala su WhatsApp: https://officinalaerte.gith
+ ub.io/strumenti/domanda-ai-nonni.html?utm_source=calendario&utm_campaign
+ =nonni
+END:VEVENT
+END:VCALENDAR
