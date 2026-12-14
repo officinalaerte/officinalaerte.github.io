@@ -37,6 +37,7 @@
 - [Tombola a distanza](https://officinalaerte.github.io/tombola/a-distanza.html): ognuno riceve la sua cartella con un link su WhatsApp e si gioca in videochiamata, gratis e senza registrazione.
 - [Cartolina di auguri con il nome](https://officinalaerte.github.io/natale/cartolina-auguri.html) da mandare su WhatsApp, e [domanda da mandare ai nonni](https://officinalaerte.github.io/strumenti/domanda-ai-nonni.html) con il calendario delle domeniche 2027.
 - [Biglietto «il tuo libro è in viaggio»](https://officinalaerte.github.io/regali/biglietto-regalo-in-arrivo.html): da stampare quando il regalo arriva dopo la festa.
+- [Rubriche pronte](https://officinalaerte.github.io/rubriche/): testi brevi e gratuiti per radio locali, settimanali e giornalini (luna e orto, smorfia, motti latini, domande ai nonni), da gennaio a febbraio 2027.
 - [Comprare dall'estero](https://officinalaerte.github.io/libri/acquistare-dall-estero.html): i nostri libri nei negozi Amazon degli altri Paesi.
 - [Smorfia napoletana](https://officinalaerte.github.io/smorfia/): i 90 numeri con il significato, una pagina per numero.
 - [Calendario lunare 2027](https://officinalaerte.github.io/calendario-lunare-2027/) e [semina con la luna](https://officinalaerte.github.io/semina-con-la-luna/): fasi lunari in ora italiana e giorni di semina per 28 ortaggi.
