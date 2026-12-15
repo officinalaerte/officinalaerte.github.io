@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Un messaggio per te</title>
+<style>
+html,body{margin:0;height:100%}
+body{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#fdf6ec,#f6e3e8);font-family:Georgia,'Times New Roman',serif;color:#3a2a2a}
+.c{box-sizing:border-box;width:min(92vw,440px);text-align:center;padding:28px 22px;background:#fff;border-radius:22px;box-shadow:0 10px 40px rgba(80,40,40,.15)}
+.n{font-size:46px;line-height:1}
+h1{font-size:24px;font-weight:normal;margin:14px 0 6px}
+p{margin:0 0 20px;color:#7a6464;font-size:15px}
+button{width:96px;height:96px;border-radius:50%;border:0;background:#c0566f;color:#fff;font-size:38px;cursor:pointer;box-shadow:0 6px 18px rgba(192,86,111,.4)}
+button:active{transform:scale(.96)}
+audio{width:100%;margin-top:22px}
+</style></head><body>
+<div class="c">
+<div class="n">🎧</div>
+<h1>Un messaggio per te</h1>
+<p>Premi play e alza il volume</p>
+<button id="b" aria-label="Ascolta">▶</button>
+<audio id="a" controls preload="metadata" src="audio.wav"></audio>
+</div>
+<script>
+const a=document.getElementById('a'),b=document.getElementById('b');
+b.onclick=()=>a.paused?a.play():a.pause();
+a.onplay=()=>b.textContent='❚❚';a.onpause=a.onended=()=>b.textContent='▶';
+</script>
+</body></html>
