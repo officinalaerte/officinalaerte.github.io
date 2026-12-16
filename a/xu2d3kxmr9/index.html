@@ -1,30 +1,104 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#3a1f45">
 <title>Un messaggio per te</title>
 <style>
-html,body{margin:0;height:100%}
-body{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#fdf6ec,#f6e3e8);font-family:Georgia,'Times New Roman',serif;color:#3a2a2a}
-.c{box-sizing:border-box;width:min(92vw,440px);text-align:center;padding:28px 22px;background:#fff;border-radius:22px;box-shadow:0 10px 40px rgba(80,40,40,.15)}
-.n{font-size:46px;line-height:1}
-h1{font-size:24px;font-weight:normal;margin:14px 0 6px}
-p{margin:0 0 20px;color:#7a6464;font-size:15px}
-button{width:96px;height:96px;border-radius:50%;border:0;background:#c0566f;color:#fff;font-size:38px;cursor:pointer;box-shadow:0 6px 18px rgba(192,86,111,.4)}
-button:active{transform:scale(.96)}
-audio{width:100%;margin-top:22px}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;height:100%}
+body{display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#fff;
+ background:radial-gradient(120% 90% at 50% 110%,#f2a07b 0%,#c4566f 38%,#5b2a5e 72%,#2a1838 100%);-webkit-tap-highlight-color:transparent}
+.bg{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:vaga 18s ease-in-out infinite alternate}
+.b1{width:60vmax;height:60vmax;background:#ff9a8b;left:-20vmax;top:-25vmax}
+.b2{width:50vmax;height:50vmax;background:#8f5bd6;right:-22vmax;top:20vh;animation-duration:22s}
+.b3{width:45vmax;height:45vmax;background:#ffcf8a;left:10vw;bottom:-28vmax;animation-duration:26s;opacity:.4}
+@keyframes vaga{to{transform:translate(6vmax,5vmax) scale(1.12)}}
+.st{position:absolute;bottom:-20px;color:rgba(255,255,255,.7);animation:sale linear infinite;font-size:14px}
+@keyframes sale{from{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.8}to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.c{position:relative;width:min(92vw,420px);text-align:center;padding:34px 24px 28px;border-radius:30px;
+ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);box-shadow:0 20px 60px rgba(30,10,40,.35);
+ -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);animation:entra .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.k{font-size:13px;letter-spacing:.22em;text-transform:uppercase;opacity:.75;margin:0}
+h1{font-size:clamp(26px,7vw,32px);font-weight:normal;font-style:italic;margin:10px 0 6px;line-height:1.15;text-shadow:0 2px 12px rgba(60,10,40,.3)}
+.s{margin:0 0 26px;opacity:.85;font-size:15px}
+.pw{position:relative;width:132px;height:132px;margin:0 auto}
+.alone{position:absolute;pointer-events:none;inset:6px;border-radius:50%;background:rgba(255,255,255,.35);animation:pulsa 2.2s ease-out infinite}
+.alone.b{animation-delay:1.1s}
+@keyframes pulsa{from{transform:scale(1);opacity:.7}to{transform:scale(1.55);opacity:0}}
+.playing .alone{animation:none;opacity:0}
+.ring{position:absolute;pointer-events:none;inset:0;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:5}
+.ring .t{stroke:rgba(255,255,255,.22)}
+.ring .p{stroke:#fff;stroke-linecap:round;stroke-dasharray:389.6;stroke-dashoffset:389.6;transition:stroke-dashoffset .25s linear}
+#b{position:absolute;inset:12px;border-radius:50%;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(145deg,#fff,#ffe6ea);box-shadow:0 10px 30px rgba(90,20,50,.4),inset 0 -4px 10px rgba(192,86,111,.15);transition:transform .15s}
+#b:active{transform:scale(.94)}
+#b svg{width:44px;height:44px;fill:#c0566f}
+#b .ic-pa,.playing #b .ic-pl,#b .ic-re{display:none}
+.playing #b .ic-pa{display:block}
+.fine #b .ic-pl{display:none}.fine #b .ic-re{display:block}
+.wave{display:flex;align-items:center;justify-content:center;gap:3px;height:56px;margin:28px 0 8px;cursor:pointer;touch-action:none}
+.wave i{display:block;width:4px;border-radius:3px;background:rgba(255,255,255,.35);transition:background .2s;min-height:4px}
+.wave i.on{background:#fff}
+.tm{display:flex;justify-content:space-between;font:13px/1 ui-monospace,Menlo,Consolas,monospace;opacity:.8;padding:0 6px}
+.fx{position:absolute;left:50%;top:40%;pointer-events:none;font-size:22px;animation:cuore 1.6s ease-out forwards}
+@keyframes cuore{from{transform:translate(-50%,0) scale(.4);opacity:1}to{transform:translate(calc(-50% + var(--x)),-160px) scale(1.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.blob,.st,.alone,.c{animation:none!important}}
 </style></head><body>
-<div class="c">
-<div class="n">🎧</div>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<main class="c" id="c">
+<p class="k">♡ per te ♡</p>
 <h1>Un messaggio per te</h1>
-<p>Premi play e alza il volume</p>
-<button id="b" aria-label="Ascolta">▶</button>
-<audio id="a" controls preload="metadata" src="audio.wav"></audio>
+<p class="s">Premi play e alza il volume</p>
+<div class="pw">
+ <span class="alone"></span><span class="alone b"></span>
+ <svg class="ring" viewBox="0 0 132 132" aria-hidden="true"><circle class="t" cx="66" cy="66" r="62"/><circle class="p" id="r" cx="66" cy="66" r="62"/></svg>
+ <button id="b" aria-label="Ascolta">
+  <svg class="ic-pl" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+  <svg class="ic-pa" viewBox="0 0 24 24"><rect x="6" y="5" width="4.2" height="14" rx="1.4"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.4"/></svg>
+  <svg class="ic-re" viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
+ </button>
 </div>
+<div class="wave" id="w" role="slider" aria-label="Posizione" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"></div>
+<div class="tm"><span id="t0">0:00</span><span id="t1">--:--</span></div>
+<audio id="a" preload="auto" src="audio.wav"></audio>
+</main>
 <script>
-const a=document.getElementById('a'),b=document.getElementById('b');
-b.onclick=()=>a.paused?a.play():a.pause();
-a.onplay=()=>b.textContent='❚❚';a.onpause=a.onended=()=>b.textContent='▶';
+const $=id=>document.getElementById(id),a=$('a'),b=$('b'),c=$('c'),w=$('w'),r=$('r'),N=42,L=389.6;
+const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'--:--';
+// barre: prima decorative, poi la vera forma d'onda del vocale
+let bars=[];
+function draw(p){w.innerHTML='';bars=p.map(v=>{const i=document.createElement('i');i.style.height=Math.max(8,v*100)+'%';w.appendChild(i);return i})}
+draw(Array.from({length:N},(_,i)=>.25+.35*Math.abs(Math.sin(i*1.7))));
+fetch(a.src).then(x=>x.arrayBuffer()).then(buf=>{
+ const O=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+ return new Promise((ok,ko)=>new O(1,1,24000).decodeAudioData(buf,ok,ko));
+}).then(ab=>{
+ const d=ab.getChannelData(0),step=Math.floor(d.length/N),p=[];
+ for(let k=0;k<N;k++){let m=0;for(let j=k*step;j<(k+1)*step;j+=8)m=Math.max(m,Math.abs(d[j]));p.push(m)}
+ const mx=Math.max(...p)||1;draw(p.map(v=>.12+.88*Math.sqrt(v/mx)));upd();
+}).catch(()=>{});
+function upd(){
+ const d=a.duration,f=d?a.currentTime/d:0;
+ r.style.strokeDashoffset=L*(1-f);$('t0').textContent=fmt(a.currentTime);$('t1').textContent=fmt(d);
+ const on=Math.round(f*bars.length);bars.forEach((x,i)=>x.classList.toggle('on',i<on));w.setAttribute('aria-valuenow',Math.round(f*100));
+}
+b.onclick=()=>{c.classList.remove('fine');a.paused?a.play():a.pause()};
+a.onplay=()=>{c.classList.add('playing');b.setAttribute('aria-label','Pausa')};
+a.onpause=()=>{c.classList.remove('playing');b.setAttribute('aria-label','Ascolta')};
+a.onended=()=>{c.classList.add('fine');b.setAttribute('aria-label','Riascolta');cuori()};
+a.ontimeupdate=a.onloadedmetadata=a.ondurationchange=upd;
+(function loop(){if(!a.paused)upd();requestAnimationFrame(loop)})();
+function seek(e){const R=w.getBoundingClientRect(),x=e.clientX-R.left;if(a.duration){a.currentTime=Math.max(0,Math.min(1,x/R.width))*a.duration;c.classList.remove('fine');upd()}}
+w.addEventListener('pointerdown',e=>{seek(e);w.setPointerCapture(e.pointerId);w.onpointermove=seek});
+w.addEventListener('pointerup',()=>w.onpointermove=null);
+w.onkeydown=e=>{if(e.key==='ArrowRight')a.currentTime+=2;if(e.key==='ArrowLeft')a.currentTime-=2;upd()};
+function cuori(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<9;i++)setTimeout(()=>{const h=document.createElement('span');h.className='fx';h.textContent=['♥','❤','💗'][i%3];h.style.setProperty('--x',(Math.random()*160-80)+'px');c.appendChild(h);setTimeout(()=>h.remove(),1700)},i*120)}
+// stelline che salgono sullo sfondo
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const bg=document.querySelector('.bg');for(let i=0;i<14;i++){const s=document.createElement('span');s.className='st';s.textContent=i%3?'✦':'♥';s.style.left=Math.random()*100+'vw';s.style.fontSize=(8+Math.random()*10)+'px';s.style.animationDuration=(12+Math.random()*14)+'s';s.style.animationDelay=(-Math.random()*20)+'s';bg.appendChild(s)}}
 </script>
 </body></html>
