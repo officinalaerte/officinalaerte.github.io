@@ -26,15 +26,15 @@ header,main,footer{position:relative;z-index:1;width:100%;max-width:440px;text-a
 .k b{display:inline-block;width:5px;height:5px;border-radius:50%;background:#ff2d87;box-shadow:0 0 10px #ff2d87;margin:0 .6em 2px;animation:rec 1.4s steps(2) infinite}
 @keyframes rec{50%{opacity:.15}}
 /* maschera */
-.stage{position:relative;width:min(66vw,290px);aspect-ratio:2/3;margin:18px auto 4px;perspective:700px;cursor:pointer;border:0;background:none;padding:0;display:block}
-.halo{position:absolute;left:50%;top:62%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+.stage{position:relative;width:min(78vw,320px);aspect-ratio:200/230;margin:18px auto 4px;perspective:700px;cursor:pointer;border:0;background:none;padding:0;display:block}
+.halo{position:absolute;left:50%;top:70%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
  background:radial-gradient(circle,rgba(255,45,135,calc(.18 + var(--g,0)*.5)) 0%,rgba(255,45,135,0) 62%);transition:background .08s}
 .mask{position:absolute;inset:0;transform-style:preserve-3d;animation:fluttua 6s ease-in-out infinite;filter:drop-shadow(0 0 calc(6px + var(--g,0)*22px) rgba(255,45,135,.75)) drop-shadow(0 24px 30px rgba(0,0,0,.8))}
 @keyframes fluttua{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-8px) rotate(1.5deg)}}
 .playing .mask{animation:carillon 4.8s ease-in-out infinite}
 @keyframes carillon{0%{transform:rotateY(-22deg) rotate(-3deg)}50%{transform:rotateY(22deg) rotate(3deg) translateY(-6px)}100%{transform:rotateY(-22deg) rotate(-3deg)}}
 .mask svg{width:100%;height:100%;overflow:visible}
-.occhi{opacity:calc(.25 + var(--g,0)*.75);transition:opacity .08s}
+.occhi{opacity:calc(.12 + var(--g,0)*.88);transition:opacity .08s}
 .tap{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font:600 10px/1 ui-sans-serif,system-ui,sans-serif;letter-spacing:.35em;color:#ff8cc0;animation:lampeggia 2s ease-in-out infinite}
 @keyframes lampeggia{50%{opacity:.25}}
 .playing .tap,.fine .tap{opacity:0;animation:none}
@@ -80,27 +80,25 @@ footer{margin-top:30px}
  <button class="stage" id="st" aria-label="Avvia il carillon">
   <div class="halo"></div>
   <div class="mask">
-   <svg viewBox="0 0 200 300" aria-hidden="true">
+   <svg viewBox="0 0 200 230" aria-hidden="true">
     <defs>
-     <linearGradient id="pelle" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3138"/><stop offset=".45" stop-color="#151116"/><stop offset="1" stop-color="#050306"/></linearGradient>
-     <linearGradient id="orecchio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8cc0"/><stop offset="1" stop-color="#9c0f55"/></linearGradient>
-     <radialGradient id="occhio"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#ff8cc0"/><stop offset="1" stop-color="#ff2d87"/></radialGradient>
-     <linearGradient id="luce" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+     <linearGradient id="nero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45434b"/><stop offset=".35" stop-color="#141216"/><stop offset="1" stop-color="#000"/></linearGradient>
+     <radialGradient id="lucido" cx=".3" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+     <radialGradient id="occhio"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ff8cc0"/><stop offset="1" stop-color="#ff2d87" stop-opacity="0"/></radialGradient>
     </defs>
-    <path fill="url(#pelle)" d="M78 140 C62 105 50 52 60 16 C65 2 80 4 84 18 C92 50 96 100 96 136 Z"/>
-    <path fill="url(#pelle)" d="M122 140 C138 105 150 52 140 16 C135 2 120 4 116 18 C108 50 104 100 104 136 Z"/>
-    <path fill="url(#orecchio)" opacity=".85" d="M80 126 C71 98 64 58 69 28 C72 19 77 20 79 29 C85 58 88 96 88 124 Z"/>
-    <path fill="url(#orecchio)" opacity=".85" d="M120 126 C129 98 136 58 131 28 C128 19 123 20 121 29 C115 58 112 96 112 124 Z"/>
-    <path fill="url(#pelle)" stroke="#ff2d87" stroke-opacity=".35" stroke-width="1.2" d="M100 118 C140 118 166 142 166 180 C166 212 150 238 132 258 C120 272 112 292 100 292 C88 292 80 272 68 258 C50 238 34 212 34 180 C34 142 60 118 100 118 Z"/>
-    <path fill="url(#luce)" d="M100 122 C66 122 42 144 40 178 C46 150 70 132 100 130 Z"/>
-    <path fill="none" stroke="#000" stroke-opacity=".55" stroke-width="2" d="M46 166 C60 152 80 152 94 164 M154 166 C140 152 120 152 106 164"/>
-    <path fill="#000" d="M52 178 C62 164 84 166 92 182 C82 194 62 194 52 178 Z M148 178 C138 164 116 166 108 182 C118 194 138 194 148 178 Z"/>
-    <g class="occhi"><path fill="url(#occhio)" d="M58 179 C66 170 82 171 87 181 C80 189 66 189 58 179 Z M142 179 C134 170 118 171 113 181 C120 189 134 189 142 179 Z"/></g>
-    <path fill="none" stroke="#ff2d87" stroke-opacity=".5" stroke-width="1.6" stroke-linecap="round" d="M78 248 C86 240 96 244 100 252 C104 244 114 240 122 248"/>
-    <path fill="#ff5fa8" d="M92 246 C96 242 104 242 108 246 L100 256 Z"/>
-    <path fill="none" stroke="#ff2d87" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="round" d="M100 256 L100 265 M91 269 C96 272 100 268 100 265 C100 268 104 272 109 269"/>
-    <g fill="#ff8cc0" opacity=".5"><circle cx="72" cy="252" r="1.4"/><circle cx="68" cy="258" r="1.4"/><circle cx="128" cy="252" r="1.4"/><circle cx="132" cy="258" r="1.4"/></g>
+    <g class="occhi"><ellipse cx="58" cy="186" rx="28" ry="20" fill="url(#occhio)"/><ellipse cx="142" cy="186" rx="28" ry="20" fill="url(#occhio)"/></g>
+    <path fill="url(#nero)" fill-rule="evenodd" stroke="#ff2d87" stroke-opacity=".45" stroke-width="1.2" stroke-linejoin="round" d="M100 100 C96 100 93 102 91 104 C90 70 72 28 44 8 C32 0 18 4 17 20 C15 55 26 95 44 124 C30 138 18 160 16 182 C15 198 22 212 36 216 C52 220 70 214 80 206 C88 200 94 196 100 196 C106 196 112 200 120 206 C130 214 148 220 164 216 C178 212 185 198 184 182 C182 160 170 138 156 124 C174 95 185 55 183 20 C182 4 168 0 156 8 C128 28 110 70 109 104 C107 102 104 100 100 100 Z M34 186 C40 168 66 164 82 178 C80 194 64 204 48 202 C38 200 32 194 34 186 Z M166 186 C160 168 134 164 118 178 C120 194 136 204 152 202 C162 200 168 194 166 186 Z"/>
+    <path fill="#000" opacity=".35" d="M40 30 C44 60 56 92 72 112 C66 84 58 50 40 30 Z M160 30 C156 60 144 92 128 112 C134 84 142 50 160 30 Z"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round">
+     <path stroke-opacity=".42" stroke-width="3.5" d="M28 26 C27 58 35 92 50 116"/>
+     <path stroke-opacity=".22" stroke-width="2.5" d="M174 30 C174 60 167 90 154 112"/>
+     <path stroke-opacity=".32" stroke-width="3" d="M74 136 C86 124 114 124 126 136"/>
+     <path stroke-opacity=".2" stroke-width="2" d="M30 172 C34 160 44 152 56 150"/>
+     <path stroke-opacity=".16" stroke-width="1.6" d="M98 160 C99 172 99 182 100 190"/>
+    </g>
+    <path fill="url(#lucido)" d="M100 108 C70 108 46 130 40 160 C60 134 84 124 100 124 Z"/>
    </svg>
+
   </div>
   <span class="tap">TOCCA LA MASCHERA</span>
  </button>
